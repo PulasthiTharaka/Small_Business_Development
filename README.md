@@ -23,6 +23,16 @@ A web platform that helps small and medium businesses sell online, find workshop
 
 Checkout is a demonstration. It records an order but does not connect to a payment provider.
 
+## Screenshots
+
+Screens from the React app, shown with sample data.
+
+| Home | Products in a category |
+|---|---|
+| ![Home page with the welcome message and search box](docs/images/home.jpg) | ![Product cards in the handmade clothing category](docs/images/products.png) |
+| **Loan information** | **Loan application form** |
+| ![Loan page explaining the application steps](docs/images/loan.jpg) | ![First loan application form](docs/images/loan-form.png) |
+
 ## Tech stack
 
 - **Frontend:** React 18, React Router 6, Material UI, React Bootstrap, Axios
