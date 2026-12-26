@@ -52,7 +52,7 @@ You need Node.js, npm and a MongoDB database.
 
 ### 1. Backend
 
-Set your own values in `backend/.env`:
+Copy `backend/.env.example` to `backend/.env` and set your own values:
 
 ```env
 MONGODB_URL=mongodb://localhost:27017/small-business
